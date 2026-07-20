@@ -1,6 +1,6 @@
 # portfolio_
 portfolio pro eyenga
-https://magical-shortbread-4d9a2a.netlify.app/
+https://marie-portfolio-2026.netlify.app/
 
 # Marie Eyenga — Portfolio
 
@@ -10,7 +10,7 @@ Je suis titulaire d'une licence en génie logiciel et passionnée par le design 
 
 ## 🌐 Mon portfolio
 
-👉 [Voir mon portfolio][https://magical-shortbread-4d9a2a.netlify.app/
+👉 [Voir mon portfolio] https://marie-portfolio-2026.netlify.app/
 
 ## 💼 Mes compétences
 
